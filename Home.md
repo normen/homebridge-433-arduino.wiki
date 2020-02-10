@@ -1,5 +1,3 @@
-# homebridge-433-arduino WIKI
-
 ## Tips & Tricks
 ### Existing 433 switches in scenes
 If you have an existing 433 hardware light switch that controls a light or plug in your home and want to control other lights when it is switched on or off I suggest adding a "button" each for the on and off states as well as a "switch". This way you can control the other lights with that button event even if the main light is in a different state.
