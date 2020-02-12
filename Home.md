@@ -1,4 +1,5 @@
-## Adding new switches
+## Manual
+### Adding new switches
 #### Using remote control
 - Open the homebridge log
 - Press a button on the remote control
